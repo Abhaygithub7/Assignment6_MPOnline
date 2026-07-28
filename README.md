@@ -6,10 +6,9 @@ This repository contains the implementation of **AI-ML Assignment – 6**, which
 
 # 👤 Student Details
 
-- **Name:** Taran Ali Ahmed
-- **Registration Number:** 23BCE10952
-- **Application Number:** IN26009846
-- **Batch:** 2B
+| 👤 Name | 🎓 Reg No | 📋 Application No |
+|---|---|---|
+| **Abhay Singh Chauhan** | `23BCE10545` | `IN26011115` |
 
 ---
 
